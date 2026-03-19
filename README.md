@@ -50,7 +50,7 @@ The project focuses on usability, modern UI design, and real-time data managemen
 
 ## 🛠️ Tech Stack
 
-* **Frontend:** React / Next.js
+* **Frontend:** React / Next.js / Python 
 * **Styling:** Tailwind CSS
 * **UI Components:** shadcn/ui
 * **Backend:** Node.js / Express (if connected)
